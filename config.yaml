@@ -1,0 +1,50 @@
+# KnowledgeLens - CSAI302 Advanced Database Systems, Lab 09
+# Every tunable of the pipeline lives here; CLI flags override individual keys.
+
+paths:
+  docs_dir: "data/labs"            # folder that holds the course Markdown (Labs 02-08)
+  cache_dir: "cache"               # vector DB cache (<fingerprint>/) and llm_responses.json
+  questions_file: "rag_questions.json"
+  results_dir: "results"
+
+chunking:
+  chunk_size: 150                  # words per chunk (sections up to this size stay whole)
+  overlap: 30                      # words shared by consecutive sliding windows (0 <= overlap < chunk_size)
+
+embedding:
+  backend: "fastembed"             # "fastembed" (BAAI/bge-small-en-v1.5) or offline "tfidf"
+  model_name: "BAAI/bge-small-en-v1.5"
+
+search:
+  default_method: "hnsw"           # "exact" or "hnsw"
+  default_k: 5                     # chunks retrieved per question
+  hnsw_m: 16                       # neighbours per node (layer > 0); layer 0 keeps up to 2*M
+  hnsw_ef: 50                      # beam width of the layer-0 search (>= k)
+  seed: 42                         # seed of the HNSW level sampler and of the benchmark RNG
+
+rag:
+  min_similarity: 0.35             # Gate 1: best cosine similarity must reach this value
+  min_keyword_overlap: 1           # Gate 2a: question keywords that must occur in the evidence
+
+generator:
+  mode: "auto"                     # "auto" (Groq, falls back to extractive) or "extractive"
+  base_url: "https://api.groq.com/openai/v1"
+  model: "qwen/qwen3.8-27b"
+  api_key_env: "GROQ_API_KEY"      # read from .env / environment - never from this file
+  temperature: 0.1
+  max_tokens: 300
+  use_cache: true                  # cache LLM responses in <cache_dir>/llm_responses.json
+
+benchmark:
+  num_vectors: 2000                # >= 1000 synthetic vectors
+  dim: 64                          # >= 32 dimensions
+  num_queries: 20                  # >= 10 synthetic queries
+  k: 10                            # k for Recall@k
+  hnsw_m: 16
+  ef_values: [10, 50]              # HNSW beam widths to compare against exact search
+  seed: 42
+
+evaluation:
+  ablation_question_id: "q1_factual"
+  ablation_k_values: [2, 5]
+  ablation_chunk_configs: [[100, 20], [200, 40]]   # [chunk_size, overlap] pairs
