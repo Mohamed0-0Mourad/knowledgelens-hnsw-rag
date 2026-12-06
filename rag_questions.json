@@ -1,0 +1,56 @@
+{
+  "course": "CSAI302 Advanced Database Systems - Lab 09 (KnowledgeLens)",
+  "corpus": "Labs 02-08 of https://github.com/7ossam-amir/csai302-course, Markdown files under data/labs/",
+  "notes": [
+    "expected_sources are paths relative to the docs folder (paths.docs_dir); run `python evaluate_rag.py --validate-sources` to check them.",
+    "expected_keywords must appear in the answer of an answerable question (case-insensitive).",
+    "q4_unrelated and q5_misleading are not answerable from the corpus: the pipeline must abstain (INSUFFICIENT_EVIDENCE)."
+  ],
+  "questions": [
+    {
+      "id": "q1_factual",
+      "type": "factual",
+      "question": "How many pages does the AVG(gpa) query read in the row store compared to the column store?",
+      "answerable": true,
+      "expected_sources": ["lab02/README.md"],
+      "ground_truth": "AVG(gpa) reads 1370 pages with row storage (NSM) and 196 pages with column storage (DSM), about 7x fewer, because the gpa column alone is 4 bytes (1023 values per page).",
+      "expected_keywords": ["1370", "196"]
+    },
+    {
+      "id": "q2_paraphrased",
+      "type": "paraphrased",
+      "question": "When averaging the grade point average over 200,000 students, how many disk blocks get touched if all attributes of a tuple are stored together versus if each attribute is stored separately?",
+      "answerable": true,
+      "expected_sources": ["lab02/README.md"],
+      "ground_truth": "The same fact as q1_factual in different words: 1370 page reads when the tuple is stored together (row store) versus 196 when each column is stored separately (column store).",
+      "expected_keywords": ["1370", "196"]
+    },
+    {
+      "id": "q3_multi_passage",
+      "type": "multi_passage",
+      "question": "Lab 3 keeps large files in an S3-compatible object store, and the Lab 8 disaster recovery plan keeps base backups and WAL archives there. What does PostgreSQL store for such a file, and what does the plan's 3-2-1 rule require of the backup copies?",
+      "answerable": true,
+      "expected_sources": ["lab03/README.md", "lab08/disaster_recovery_plan.md"],
+      "ground_truth": "Combines two labs. Lab 3: PostgreSQL keeps only the file's metadata and the object's address (bucket / object_key) while the bytes live in the object store. Lab 8: the disaster recovery plan's 3-2-1 rule requires three copies (primary data, site A bucket, site B bucket), two storage types (block disks, object storage) and one copy off-site and immutable (object lock in compliance mode).",
+      "expected_keywords": ["metadata", "immutable"]
+    },
+    {
+      "id": "q4_unrelated",
+      "type": "unrelated",
+      "question": "What are the ingredients of a classic French omelette?",
+      "answerable": false,
+      "expected_sources": [],
+      "ground_truth": "Out of domain: the course corpus does not discuss cooking. The pipeline must abstain.",
+      "expected_keywords": []
+    },
+    {
+      "id": "q5_misleading",
+      "type": "misleading",
+      "question": "Why does PostgreSQL's crash recovery run an undo pass to roll back loser transactions?",
+      "answerable": false,
+      "expected_sources": [],
+      "ground_truth": "False premise: Lab 8 states that PostgreSQL has no undo pass. MVCC leaves an aborted transaction's tuple versions in place (marked invisible by the commit log) and VACUUM removes them later; the undo pass belongs to ARIES. The pipeline must abstain instead of answering.",
+      "expected_keywords": []
+    }
+  ]
+}
