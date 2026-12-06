@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Secrets (contains GROQ_API_KEY) - never commit
+.env
+
+# Local caches: vector DB cache, LLM response cache, downloaded model weights
+cache/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Packaged submission archives
+*.zip
+
+data/
+
+.idae/
