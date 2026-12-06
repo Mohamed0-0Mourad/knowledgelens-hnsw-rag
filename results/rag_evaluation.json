@@ -1,0 +1,3242 @@
+{
+  "generated_at": "2026-12-06T20:27:00Z",
+  "elapsed_seconds": 109.35,
+  "method": "hnsw",
+  "k": 5,
+  "min_similarity": 0.35,
+  "chunk_size": 150,
+  "overlap": 30,
+  "embedding_backend": "fastembed",
+  "generator": "auto (GROQ_API_KEY is set, Groq LLM first) | response cache on",
+  "questions": [
+    {
+      "id": "q1_factual",
+      "type": "factual",
+      "question": "How many pages does the AVG(gpa) query read in the row store compared to the column store?",
+      "answerable": true,
+      "expected_sources": [
+        "lab02/README.md"
+      ],
+      "expected_keywords": [
+        "1370",
+        "196"
+      ],
+      "ground_truth": "AVG(gpa) reads 1370 pages with row storage (NSM) and 196 pages with column storage (DSM), about 7x fewer, because the gpa column alone is 4 bytes (1023 values per page).",
+      "status": "supported",
+      "abstained": false,
+      "abstention_reason": null,
+      "answer": "The AVG(gpa) query reads 1370 pages in the row store and 196 pages in the column store [lab02_readme_c006].",
+      "citations": [
+        "lab02_readme_c006"
+      ],
+      "stripped_citations": [],
+      "generator": "groq",
+      "generator_note": "api",
+      "cache_hit": false,
+      "method": "hnsw",
+      "k": 5,
+      "gate": {
+        "passed": true,
+        "gate": null,
+        "reason": null,
+        "top_score": 0.8521,
+        "min_similarity": 0.35,
+        "min_keyword_overlap": 1,
+        "query_keywords": [
+          "how",
+          "many",
+          "pages",
+          "avg",
+          "gpa",
+          "query",
+          "read",
+          "row",
+          "store",
+          "column"
+        ],
+        "matched_keywords": [
+          "many",
+          "pages",
+          "avg",
+          "gpa",
+          "query",
+          "read",
+          "row",
+          "store",
+          "column"
+        ]
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "lab02_readme_c006",
+          "score": 0.8521,
+          "source_path": "lab02/README.md",
+          "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "lab02_practice_student_task_c004",
+          "score": 0.8041,
+          "source_path": "lab02/practice/STUDENT_TASK.md",
+          "section": "Lab 2 Practice > Task 3 — Calculate Average GPA"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "lab02_readme_c009",
+          "score": 0.7579,
+          "source_path": "lab02/README.md",
+          "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Practice"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "lab02_practice_readme_c000",
+          "score": 0.7376,
+          "source_path": "lab02/practice/README.md",
+          "section": "Lab 2 Practice"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "lab06_readme_c020",
+          "score": 0.7341,
+          "source_path": "lab06/README.md",
+          "section": "Lab 6 — Query Optimization & Cost-Based Planning > Simplifications and limits"
+        }
+      ],
+      "retrieval_ms": 8.3,
+      "generation_ms": 1254.957,
+      "search_trace": {
+        "entry_point_id": 27,
+        "entry_point_level": 1,
+        "k": 5,
+        "ef_search": 50,
+        "layer_transitions": [
+          {
+            "layer": 1,
+            "start_node": 27,
+            "num_hops": 1,
+            "path": [
+              27,
+              68
+            ],
+            "exit_node": 68,
+            "exit_score": 0.7007777690887451
+          }
+        ],
+        "layer0_visited_count": 203,
+        "similarity_computations": 205,
+        "exact_fallback_filled": 0,
+        "final_candidates": [
+          [
+            "lab02_readme_c006",
+            0.8521028757095337
+          ],
+          [
+            "lab02_practice_student_task_c004",
+            0.8040616512298584
+          ],
+          [
+            "lab02_readme_c009",
+            0.757904589176178
+          ],
+          [
+            "lab02_practice_readme_c000",
+            0.7375704050064087
+          ],
+          [
+            "lab06_readme_c020",
+            0.7341034412384033
+          ],
+          [
+            "lab06_readme_c019",
+            0.7313997745513916
+          ],
+          [
+            "lab06_practice_student_task_c007",
+            0.7309368848800659
+          ],
+          [
+            "lab05_practice_student_task_c008",
+            0.7281585335731506
+          ],
+          [
+            "lab02_readme_c003",
+            0.7208585143089294
+          ],
+          [
+            "lab02_readme_c001",
+            0.719523549079895
+          ],
+          [
+            "lab02_readme_c000",
+            0.7183825969696045
+          ],
+          [
+            "lab06_readme_c012",
+            0.7102554440498352
+          ],
+          [
+            "lab06_readme_c013",
+            0.7094626426696777
+          ],
+          [
+            "lab02_readme_c004",
+            0.7092266082763672
+          ],
+          [
+            "lab06_readme_c008",
+            0.7087678909301758
+          ],
+          [
+            "lab06_practice_student_task_c008",
+            0.7076938152313232
+          ],
+          [
+            "lab06_readme_c006",
+            0.7050315141677856
+          ],
+          [
+            "lab05_practice_readme_c000",
+            0.7007777690887451
+          ],
+          [
+            "lab06_readme_c010",
+            0.6985357999801636
+          ],
+          [
+            "lab04_readme_c018",
+            0.6962772607803345
+          ],
+          [
+            "lab06_readme_c003",
+            0.6953765153884888
+          ],
+          [
+            "lab06_practice_student_task_c001",
+            0.6947556734085083
+          ],
+          [
+            "lab06_readme_c001",
+            0.6931136846542358
+          ],
+          [
+            "lab06_readme_c014",
+            0.6915234923362732
+          ],
+          [
+            "lab05_readme_c005",
+            0.6902267932891846
+          ],
+          [
+            "lab06_readme_c004",
+            0.6869477033615112
+          ],
+          [
+            "lab06_readme_c009",
+            0.6862181425094604
+          ],
+          [
+            "lab06_readme_c015",
+            0.6837168335914612
+          ],
+          [
+            "lab05_practice_student_task_c002",
+            0.6785565614700317
+          ],
+          [
+            "lab05_readme_c010",
+            0.6765854358673096
+          ],
+          [
+            "lab05_readme_c006",
+            0.6739049553871155
+          ],
+          [
+            "lab02_practice_student_task_c005",
+            0.6711674928665161
+          ],
+          [
+            "lab02_readme_c007",
+            0.6702382564544678
+          ],
+          [
+            "lab05_readme_c009",
+            0.669617235660553
+          ],
+          [
+            "lab07_readme_c021",
+            0.6694595217704773
+          ],
+          [
+            "lab04_readme_c014",
+            0.6656416058540344
+          ],
+          [
+            "lab05_readme_c000",
+            0.6647384762763977
+          ],
+          [
+            "lab08_practice_student_task_c000",
+            0.6639888286590576
+          ],
+          [
+            "lab06_readme_c018",
+            0.6623212099075317
+          ],
+          [
+            "lab04_readme_c007",
+            0.6622018814086914
+          ],
+          [
+            "lab05_readme_c011",
+            0.661463737487793
+          ],
+          [
+            "lab08_practice_student_task_c015",
+            0.6611040234565735
+          ],
+          [
+            "lab06_readme_c005",
+            0.6601958870887756
+          ],
+          [
+            "lab02_readme_c008",
+            0.6594051122665405
+          ],
+          [
+            "lab08_practice_worksheet_c002",
+            0.6588886976242065
+          ],
+          [
+            "lab08_practice_student_task_c003",
+            0.6588073372840881
+          ],
+          [
+            "lab06_readme_c000",
+            0.6576770544052124
+          ],
+          [
+            "lab08_practice_worksheet_c007",
+            0.6556174755096436
+          ],
+          [
+            "lab02_readme_c005",
+            0.6545653343200684
+          ],
+          [
+            "lab04_readme_c000",
+            0.6542046070098877
+          ]
+        ],
+        "num_nodes": 231
+      },
+      "diagnostics": [
+        "RETRIEVAL: 5 chunk(s) via hnsw in 8.3 ms; top-1 cosine 0.852; 5/5 above the 0.35 threshold.",
+        "GENERATION: groq produced the answer; 1 citation(s) resolved to retrieved chunks."
+      ],
+      "retrieved_sources": [
+        "lab02/README.md",
+        "lab02/practice/STUDENT_TASK.md",
+        "lab02/practice/README.md",
+        "lab06/README.md"
+      ],
+      "cited_sources": [
+        "lab02/README.md"
+      ],
+      "keywords_found": [
+        "1370",
+        "196"
+      ],
+      "keywords_in_evidence": {
+        "1370": [
+          "lab02_readme_c006"
+        ],
+        "196": [
+          "lab02_readme_c006"
+        ]
+      },
+      "extractive_keyword_ranks": {},
+      "checks": {
+        "retrieval_and_gates": true,
+        "answer": true,
+        "expected_sources_retrieved": true,
+        "expected_sources_cited": true
+      },
+      "passed": true
+    },
+    {
+      "id": "q2_paraphrased",
+      "type": "paraphrased",
+      "question": "When averaging the grade point average over 200,000 students, how many disk blocks get touched if all attributes of a tuple are stored together versus if each attribute is stored separately?",
+      "answerable": true,
+      "expected_sources": [
+        "lab02/README.md"
+      ],
+      "expected_keywords": [
+        "1370",
+        "196"
+      ],
+      "ground_truth": "The same fact as q1_factual in different words: 1370 page reads when the tuple is stored together (row store) versus 196 when each column is stored separately (column store).",
+      "status": "supported",
+      "abstained": false,
+      "abstention_reason": null,
+      "answer": "When averaging the GPA over 200,000 students, the row storage format touches 1370 disk blocks, whereas the column storage format touches 196 disk blocks [lab02_readme_c006].",
+      "citations": [
+        "lab02_readme_c006"
+      ],
+      "stripped_citations": [],
+      "generator": "groq",
+      "generator_note": "api",
+      "cache_hit": false,
+      "method": "hnsw",
+      "k": 5,
+      "gate": {
+        "passed": true,
+        "gate": null,
+        "reason": null,
+        "top_score": 0.6808,
+        "min_similarity": 0.35,
+        "min_keyword_overlap": 1,
+        "query_keywords": [
+          "averaging",
+          "grade",
+          "point",
+          "average",
+          "200",
+          "000",
+          "students",
+          "how",
+          "many",
+          "disk",
+          "blocks",
+          "get",
+          "touched",
+          "attributes",
+          "tuple",
+          "stored",
+          "together",
+          "versus",
+          "attribute",
+          "separately"
+        ],
+        "matched_keywords": [
+          "averaging",
+          "grade",
+          "average",
+          "200",
+          "000",
+          "students",
+          "tuple",
+          "stored",
+          "versus"
+        ]
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "lab02_readme_c006",
+          "score": 0.6808,
+          "source_path": "lab02/README.md",
+          "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "lab05_practice_readme_c000",
+          "score": 0.6755,
+          "source_path": "lab05/practice/README.md",
+          "section": "Lab 5 Practice"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "lab04_readme_c014",
+          "score": 0.6742,
+          "source_path": "lab04/README.md",
+          "section": "Lab 4 — Index Structures: B+ Tree, LSM Tree, R-Tree > Results > 2. B+ tree vs LSM tree"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "lab02_practice_readme_c000",
+          "score": 0.667,
+          "source_path": "lab02/practice/README.md",
+          "section": "Lab 2 Practice"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "lab02_practice_student_task_c004",
+          "score": 0.6648,
+          "source_path": "lab02/practice/STUDENT_TASK.md",
+          "section": "Lab 2 Practice > Task 3 — Calculate Average GPA"
+        }
+      ],
+      "retrieval_ms": 9.652,
+      "generation_ms": 1555.993,
+      "search_trace": {
+        "entry_point_id": 27,
+        "entry_point_level": 1,
+        "k": 5,
+        "ef_search": 50,
+        "layer_transitions": [
+          {
+            "layer": 1,
+            "start_node": 27,
+            "num_hops": 1,
+            "path": [
+              27,
+              68
+            ],
+            "exit_node": 68,
+            "exit_score": 0.675503671169281
+          }
+        ],
+        "layer0_visited_count": 190,
+        "similarity_computations": 194,
+        "exact_fallback_filled": 0,
+        "final_candidates": [
+          [
+            "lab02_readme_c006",
+            0.6807630062103271
+          ],
+          [
+            "lab05_practice_readme_c000",
+            0.675503671169281
+          ],
+          [
+            "lab04_readme_c014",
+            0.6741634607315063
+          ],
+          [
+            "lab02_practice_readme_c000",
+            0.6669645309448242
+          ],
+          [
+            "lab02_practice_student_task_c004",
+            0.664797842502594
+          ],
+          [
+            "lab04_readme_c012",
+            0.6628902554512024
+          ],
+          [
+            "lab04_readme_c017",
+            0.6621664762496948
+          ],
+          [
+            "lab04_readme_c007",
+            0.6607441902160645
+          ],
+          [
+            "lab02_readme_c001",
+            0.6587315201759338
+          ],
+          [
+            "lab02_readme_c004",
+            0.6586194038391113
+          ],
+          [
+            "lab04_readme_c018",
+            0.6585565805435181
+          ],
+          [
+            "lab05_practice_student_task_c008",
+            0.6574552655220032
+          ],
+          [
+            "lab05_practice_student_task_c002",
+            0.6571775674819946
+          ],
+          [
+            "lab03_readme_c007",
+            0.6549773216247559
+          ],
+          [
+            "lab06_practice_student_task_c010",
+            0.653555691242218
+          ],
+          [
+            "lab02_readme_c009",
+            0.6527113914489746
+          ],
+          [
+            "lab06_readme_c020",
+            0.6480172872543335
+          ],
+          [
+            "lab02_practice_student_task_c005",
+            0.6462756991386414
+          ],
+          [
+            "lab02_readme_c007",
+            0.6451951265335083
+          ],
+          [
+            "lab04_readme_c000",
+            0.6451947093009949
+          ],
+          [
+            "lab02_readme_c000",
+            0.6439915895462036
+          ],
+          [
+            "lab04_readme_c008",
+            0.6433731317520142
+          ],
+          [
+            "lab04_readme_c004",
+            0.6403505802154541
+          ],
+          [
+            "lab02_readme_c008",
+            0.6397287845611572
+          ],
+          [
+            "lab05_readme_c007",
+            0.6395806074142456
+          ],
+          [
+            "lab02_readme_c003",
+            0.6363710761070251
+          ],
+          [
+            "lab04_readme_c020",
+            0.6358944177627563
+          ],
+          [
+            "lab05_practice_student_task_c006",
+            0.6352906227111816
+          ],
+          [
+            "lab06_practice_student_task_c009",
+            0.6334258317947388
+          ],
+          [
+            "lab08_practice_student_task_c001",
+            0.6333782076835632
+          ],
+          [
+            "lab04_readme_c005",
+            0.6323571801185608
+          ],
+          [
+            "lab03_readme_c001",
+            0.6308994293212891
+          ],
+          [
+            "lab06_practice_student_task_c001",
+            0.6301036477088928
+          ],
+          [
+            "lab04_readme_c021",
+            0.6294745206832886
+          ],
+          [
+            "lab02_practice_student_task_c001",
+            0.6292071342468262
+          ],
+          [
+            "lab05_practice_student_task_c000",
+            0.6278989315032959
+          ],
+          [
+            "lab04_readme_c015",
+            0.6278526186943054
+          ],
+          [
+            "lab06_practice_student_task_c006",
+            0.6278238296508789
+          ],
+          [
+            "lab04_readme_c009",
+            0.62734454870224
+          ],
+          [
+            "lab06_readme_c017",
+            0.6260051727294922
+          ],
+          [
+            "lab03_readme_c013",
+            0.6257637739181519
+          ],
+          [
+            "lab06_readme_c006",
+            0.6231083869934082
+          ],
+          [
+            "lab08_practice_student_task_c015",
+            0.6227982044219971
+          ],
+          [
+            "lab04_readme_c011",
+            0.6204888820648193
+          ],
+          [
+            "lab06_practice_student_task_c008",
+            0.6201142072677612
+          ],
+          [
+            "lab05_readme_c011",
+            0.6196268200874329
+          ],
+          [
+            "lab08_practice_student_task_c014",
+            0.6187571883201599
+          ],
+          [
+            "lab05_practice_readme_c001",
+            0.6158456206321716
+          ],
+          [
+            "lab06_practice_student_task_c003",
+            0.6156214475631714
+          ],
+          [
+            "lab03_readme_c005",
+            0.6142275333404541
+          ]
+        ],
+        "num_nodes": 231
+      },
+      "diagnostics": [
+        "RETRIEVAL: 5 chunk(s) via hnsw in 9.7 ms; top-1 cosine 0.681; 5/5 above the 0.35 threshold.",
+        "GENERATION: groq produced the answer; 1 citation(s) resolved to retrieved chunks."
+      ],
+      "retrieved_sources": [
+        "lab02/README.md",
+        "lab05/practice/README.md",
+        "lab04/README.md",
+        "lab02/practice/README.md",
+        "lab02/practice/STUDENT_TASK.md"
+      ],
+      "cited_sources": [
+        "lab02/README.md"
+      ],
+      "keywords_found": [
+        "1370",
+        "196"
+      ],
+      "keywords_in_evidence": {
+        "1370": [
+          "lab02_readme_c006"
+        ],
+        "196": [
+          "lab02_readme_c006"
+        ]
+      },
+      "extractive_keyword_ranks": {},
+      "checks": {
+        "retrieval_and_gates": true,
+        "answer": true,
+        "expected_sources_retrieved": true,
+        "expected_sources_cited": true
+      },
+      "passed": true
+    },
+    {
+      "id": "q3_multi_passage",
+      "type": "multi_passage",
+      "question": "Lab 3 keeps large files in an S3-compatible object store, and the Lab 8 disaster recovery plan keeps base backups and WAL archives there. What does PostgreSQL store for such a file, and what does the plan's 3-2-1 rule require of the backup copies?",
+      "answerable": true,
+      "expected_sources": [
+        "lab03/README.md",
+        "lab08/disaster_recovery_plan.md"
+      ],
+      "expected_keywords": [
+        "metadata",
+        "immutable"
+      ],
+      "ground_truth": "Combines two labs. Lab 3: PostgreSQL keeps only the file's metadata and the object's address (bucket / object_key) while the bytes live in the object store. Lab 8: the disaster recovery plan's 3-2-1 rule requires three copies (primary data, site A bucket, site B bucket), two storage types (block disks, object storage) and one copy off-site and immutable (object lock in compliance mode).",
+      "status": "supported",
+      "abstained": false,
+      "abstention_reason": null,
+      "answer": "For large files, PostgreSQL stores only the file metadata and the object's address (pointer) in the `lab03.documents` table, while the actual file bytes reside in the S3-compatible object store [lab03_readme_c007] [lab03_readme_c000]. The disaster recovery plan's 3-2-1 rule requires three copies of the data (primary data, site A bucket, site B bucket), stored across two different storage types (block disks and object storage), with at least one copy kept off-site and immutable [lab08_disaster_recovery_plan_c008].",
+      "citations": [
+        "lab03_readme_c007",
+        "lab03_readme_c000",
+        "lab08_disaster_recovery_plan_c008"
+      ],
+      "stripped_citations": [],
+      "generator": "groq",
+      "generator_note": "api",
+      "cache_hit": false,
+      "method": "hnsw",
+      "k": 5,
+      "gate": {
+        "passed": true,
+        "gate": null,
+        "reason": null,
+        "top_score": 0.838,
+        "min_similarity": 0.35,
+        "min_keyword_overlap": 1,
+        "query_keywords": [
+          "lab",
+          "keeps",
+          "large",
+          "files",
+          "compatible",
+          "object",
+          "store",
+          "disaster",
+          "recovery",
+          "plan",
+          "base",
+          "backups",
+          "wal",
+          "archives",
+          "postgresql",
+          "file",
+          "rule",
+          "require",
+          "backup",
+          "copies"
+        ],
+        "matched_keywords": [
+          "lab",
+          "keeps",
+          "large",
+          "files",
+          "compatible",
+          "object",
+          "store",
+          "disaster",
+          "recovery",
+          "plan",
+          "base",
+          "backups",
+          "wal",
+          "archives",
+          "postgresql",
+          "file",
+          "rule",
+          "backup",
+          "copies"
+        ]
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "lab03_readme_c007",
+          "score": 0.838,
+          "source_path": "lab03/README.md",
+          "section": "Lab 3 — Shared Disk, Object Storage, and TLS > Part 3 — Large data in object storage, metadata in PostgreSQL"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "lab08_disaster_recovery_plan_c008",
+          "score": 0.8336,
+          "source_path": "lab08/disaster_recovery_plan.md",
+          "section": "Disaster Recovery Plan - Course Ledger Service (worked example) > 4. Backup and archiving strategy"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "lab03_readme_c001",
+          "score": 0.8265,
+          "source_path": "lab03/README.md",
+          "section": "Lab 3 — Shared Disk, Object Storage, and TLS > Files"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "lab03_readme_c000",
+          "score": 0.8088,
+          "source_path": "lab03/README.md",
+          "section": "Lab 3 — Shared Disk, Object Storage, and TLS"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "lab03_readme_c013",
+          "score": 0.7969,
+          "source_path": "lab03/README.md",
+          "section": "Lab 3 — Shared Disk, Object Storage, and TLS > Practice"
+        }
+      ],
+      "retrieval_ms": 13.535,
+      "generation_ms": 836.479,
+      "search_trace": {
+        "entry_point_id": 27,
+        "entry_point_level": 1,
+        "k": 5,
+        "ef_search": 50,
+        "layer_transitions": [
+          {
+            "layer": 1,
+            "start_node": 27,
+            "num_hops": 0,
+            "path": [
+              27
+            ],
+            "exit_node": 27,
+            "exit_score": 0.8379871845245361
+          }
+        ],
+        "layer0_visited_count": 196,
+        "similarity_computations": 197,
+        "exact_fallback_filled": 0,
+        "final_candidates": [
+          [
+            "lab03_readme_c007",
+            0.8379871845245361
+          ],
+          [
+            "lab08_disaster_recovery_plan_c008",
+            0.8336057662963867
+          ],
+          [
+            "lab03_readme_c001",
+            0.8265397548675537
+          ],
+          [
+            "lab03_readme_c000",
+            0.8087940216064453
+          ],
+          [
+            "lab03_readme_c013",
+            0.7968622446060181
+          ],
+          [
+            "lab08_readme_c022",
+            0.7852296829223633
+          ],
+          [
+            "lab08_disaster_recovery_plan_c002",
+            0.7835066914558411
+          ],
+          [
+            "lab03_readme_c006",
+            0.7811095714569092
+          ],
+          [
+            "lab08_practice_student_task_c000",
+            0.7803425788879395
+          ],
+          [
+            "lab03_readme_c005",
+            0.7800060510635376
+          ],
+          [
+            "lab08_practice_student_task_c015",
+            0.7798435688018799
+          ],
+          [
+            "lab08_disaster_recovery_plan_c001",
+            0.7782434225082397
+          ],
+          [
+            "lab08_readme_c026",
+            0.7756510972976685
+          ],
+          [
+            "lab08_readme_c003",
+            0.7711080312728882
+          ],
+          [
+            "lab08_readme_c025",
+            0.7662602663040161
+          ],
+          [
+            "lab07_readme_c017",
+            0.7662346959114075
+          ],
+          [
+            "lab08_practice_student_task_c016",
+            0.7647726535797119
+          ],
+          [
+            "lab02_readme_c000",
+            0.7645424604415894
+          ],
+          [
+            "lab08_disaster_recovery_plan_c009",
+            0.7640440464019775
+          ],
+          [
+            "lab08_disaster_recovery_plan_c015",
+            0.7630679607391357
+          ],
+          [
+            "lab07_readme_c014",
+            0.7627115249633789
+          ],
+          [
+            "lab08_readme_c030",
+            0.7604223489761353
+          ],
+          [
+            "lab08_readme_c024",
+            0.7551742792129517
+          ],
+          [
+            "lab03_readme_c004",
+            0.7551310062408447
+          ],
+          [
+            "lab07_readme_c001",
+            0.7523831725120544
+          ],
+          [
+            "lab08_readme_c000",
+            0.7521390318870544
+          ],
+          [
+            "lab08_readme_c011",
+            0.7520968317985535
+          ],
+          [
+            "lab08_practice_readme_c000",
+            0.7516391277313232
+          ],
+          [
+            "lab08_disaster_recovery_plan_c016",
+            0.7483395338058472
+          ],
+          [
+            "lab07_readme_c021",
+            0.7476743459701538
+          ],
+          [
+            "lab08_practice_student_task_c013",
+            0.7438546419143677
+          ],
+          [
+            "lab03_readme_c012",
+            0.7419009208679199
+          ],
+          [
+            "lab07_readme_c019",
+            0.7405785918235779
+          ],
+          [
+            "lab08_disaster_recovery_plan_c005",
+            0.740493893623352
+          ],
+          [
+            "lab08_readme_c032",
+            0.7395926713943481
+          ],
+          [
+            "lab07_practice_student_task_c000",
+            0.7394422292709351
+          ],
+          [
+            "lab07_practice_student_task_c007",
+            0.7361401319503784
+          ],
+          [
+            "lab08_disaster_recovery_plan_c010",
+            0.7338619232177734
+          ],
+          [
+            "lab08_practice_student_task_c001",
+            0.7321774959564209
+          ],
+          [
+            "lab07_readme_c010",
+            0.7317932844161987
+          ],
+          [
+            "lab08_readme_c028",
+            0.7314931154251099
+          ],
+          [
+            "lab08_practice_worksheet_c009",
+            0.7307958602905273
+          ],
+          [
+            "lab06_readme_c014",
+            0.7299066781997681
+          ],
+          [
+            "lab06_readme_c003",
+            0.7296142578125
+          ],
+          [
+            "lab08_practice_student_task_c014",
+            0.7290167808532715
+          ],
+          [
+            "lab08_readme_c009",
+            0.7286893129348755
+          ],
+          [
+            "lab08_practice_student_task_c002",
+            0.726405918598175
+          ],
+          [
+            "lab03_readme_c008",
+            0.725830078125
+          ],
+          [
+            "lab08_practice_student_task_c005",
+            0.7255288362503052
+          ],
+          [
+            "lab06_readme_c011",
+            0.7248314619064331
+          ]
+        ],
+        "num_nodes": 231
+      },
+      "diagnostics": [
+        "RETRIEVAL: 5 chunk(s) via hnsw in 13.5 ms; top-1 cosine 0.838; 5/5 above the 0.35 threshold.",
+        "GENERATION: groq produced the answer; 3 citation(s) resolved to retrieved chunks."
+      ],
+      "retrieved_sources": [
+        "lab03/README.md",
+        "lab08/disaster_recovery_plan.md"
+      ],
+      "cited_sources": [
+        "lab03/README.md",
+        "lab08/disaster_recovery_plan.md"
+      ],
+      "keywords_found": [
+        "metadata",
+        "immutable"
+      ],
+      "keywords_in_evidence": {
+        "metadata": [
+          "lab03_readme_c007",
+          "lab03_readme_c001",
+          "lab03_readme_c000"
+        ],
+        "immutable": [
+          "lab08_disaster_recovery_plan_c008"
+        ]
+      },
+      "extractive_keyword_ranks": {},
+      "checks": {
+        "retrieval_and_gates": true,
+        "answer": true,
+        "expected_sources_retrieved": true,
+        "expected_sources_cited": true
+      },
+      "passed": true
+    },
+    {
+      "id": "q4_unrelated",
+      "type": "unrelated",
+      "question": "What are the ingredients of a classic French omelette?",
+      "answerable": false,
+      "expected_sources": [],
+      "expected_keywords": [],
+      "ground_truth": "Out of domain: the course corpus does not discuss cooking. The pipeline must abstain.",
+      "status": "abstained",
+      "abstained": true,
+      "abstention_reason": "no_keyword_overlap",
+      "answer": "INSUFFICIENT_EVIDENCE: the retrieved passages do not contain any of the question's key terms, so they are not trusted as evidence for an answer.",
+      "citations": [],
+      "stripped_citations": [],
+      "generator": "none",
+      "generator_note": "not attempted",
+      "cache_hit": false,
+      "method": "hnsw",
+      "k": 5,
+      "gate": {
+        "passed": false,
+        "gate": "gate2a_lexical",
+        "reason": "no_keyword_overlap",
+        "top_score": 0.4525,
+        "min_similarity": 0.35,
+        "min_keyword_overlap": 1,
+        "query_keywords": [
+          "ingredients",
+          "classic",
+          "french",
+          "omelette"
+        ],
+        "matched_keywords": []
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "lab08_readme_c024",
+          "score": 0.4525,
+          "source_path": "lab08/README.md",
+          "section": "Lab 8 - Crash Recovery with ARIES > Prepare the PostgreSQL fixture"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "lab06_practice_student_task_c004",
+          "score": 0.4519,
+          "source_path": "lab06/practice/STUDENT_TASK.md",
+          "section": "Practice 6 — Selectivity-aware access-path advisor > Statistics and exact formulas"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "lab06_practice_student_task_c002",
+          "score": 0.4488,
+          "source_path": "lab06/practice/STUDENT_TASK.md",
+          "section": "Practice 6 — Selectivity-aware access-path advisor > Statistics and exact formulas"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "lab04_readme_c012",
+          "score": 0.4471,
+          "source_path": "lab04/README.md",
+          "section": "Lab 4 — Index Structures: B+ Tree, LSM Tree, R-Tree > Results > 1. Building the B+ tree"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "lab05_practice_student_task_c007",
+          "score": 0.4447,
+          "source_path": "lab05/practice/STUDENT_TASK.md",
+          "section": "Lab 5 Practice — A Small School > Check your work"
+        }
+      ],
+      "retrieval_ms": 6.882,
+      "generation_ms": 0.0,
+      "search_trace": {
+        "entry_point_id": 27,
+        "entry_point_level": 1,
+        "k": 5,
+        "ef_search": 50,
+        "layer_transitions": [
+          {
+            "layer": 1,
+            "start_node": 27,
+            "num_hops": 1,
+            "path": [
+              27,
+              68
+            ],
+            "exit_node": 68,
+            "exit_score": 0.4264754354953766
+          }
+        ],
+        "layer0_visited_count": 200,
+        "similarity_computations": 200,
+        "exact_fallback_filled": 0,
+        "final_candidates": [
+          [
+            "lab08_readme_c024",
+            0.452461838722229
+          ],
+          [
+            "lab06_practice_student_task_c004",
+            0.451911985874176
+          ],
+          [
+            "lab06_practice_student_task_c002",
+            0.4488394856452942
+          ],
+          [
+            "lab04_readme_c012",
+            0.4471142888069153
+          ],
+          [
+            "lab05_practice_student_task_c007",
+            0.44466716051101685
+          ],
+          [
+            "lab02_practice_student_task_c005",
+            0.44443923234939575
+          ],
+          [
+            "lab07_readme_c016",
+            0.442868709564209
+          ],
+          [
+            "lab07_readme_c017",
+            0.4409206509590149
+          ],
+          [
+            "lab06_practice_student_task_c003",
+            0.44078272581100464
+          ],
+          [
+            "lab02_practice_readme_c002",
+            0.43979471921920776
+          ],
+          [
+            "lab02_practice_readme_c001",
+            0.4382394552230835
+          ],
+          [
+            "lab03_readme_c013",
+            0.43799084424972534
+          ],
+          [
+            "lab04_readme_c005",
+            0.4321903586387634
+          ],
+          [
+            "lab03_readme_c001",
+            0.4318690598011017
+          ],
+          [
+            "lab02_practice_student_task_c001",
+            0.4315589666366577
+          ],
+          [
+            "lab04_readme_c007",
+            0.4294123649597168
+          ],
+          [
+            "lab05_practice_readme_c000",
+            0.4264754354953766
+          ],
+          [
+            "lab06_readme_c013",
+            0.4256542921066284
+          ],
+          [
+            "lab06_readme_c011",
+            0.4249773919582367
+          ],
+          [
+            "lab02_readme_c002",
+            0.4239703416824341
+          ],
+          [
+            "lab02_practice_student_task_c006",
+            0.42368975281715393
+          ],
+          [
+            "lab05_practice_student_task_c004",
+            0.42325013875961304
+          ],
+          [
+            "lab07_practice_student_task_c008",
+            0.42311492562294006
+          ],
+          [
+            "lab05_readme_c011",
+            0.4224715828895569
+          ],
+          [
+            "lab03_readme_c000",
+            0.42225947976112366
+          ],
+          [
+            "lab08_practice_worksheet_c011",
+            0.4207752048969269
+          ],
+          [
+            "lab06_practice_student_task_c006",
+            0.4206259846687317
+          ],
+          [
+            "lab08_readme_c022",
+            0.42001691460609436
+          ],
+          [
+            "lab06_readme_c006",
+            0.41965794563293457
+          ],
+          [
+            "lab06_practice_readme_c002",
+            0.4172274172306061
+          ],
+          [
+            "lab05_practice_student_task_c003",
+            0.4156854748725891
+          ],
+          [
+            "lab05_readme_c002",
+            0.4151461124420166
+          ],
+          [
+            "lab02_practice_student_task_c003",
+            0.4150111675262451
+          ],
+          [
+            "lab04_readme_c020",
+            0.414267361164093
+          ],
+          [
+            "lab04_readme_c000",
+            0.41331660747528076
+          ],
+          [
+            "lab05_practice_student_task_c002",
+            0.41305652260780334
+          ],
+          [
+            "lab04_readme_c013",
+            0.4130363464355469
+          ],
+          [
+            "lab05_practice_student_task_c005",
+            0.4128188490867615
+          ],
+          [
+            "lab03_readme_c006",
+            0.412447065114975
+          ],
+          [
+            "lab02_practice_readme_c000",
+            0.4124045968055725
+          ],
+          [
+            "lab06_readme_c012",
+            0.41057080030441284
+          ],
+          [
+            "lab07_readme_c014",
+            0.4096508324146271
+          ],
+          [
+            "lab08_readme_c011",
+            0.4095805585384369
+          ],
+          [
+            "lab08_readme_c025",
+            0.40921229124069214
+          ],
+          [
+            "lab08_practice_worksheet_c006",
+            0.4089020788669586
+          ],
+          [
+            "lab05_practice_readme_c001",
+            0.40876996517181396
+          ],
+          [
+            "lab05_readme_c008",
+            0.4086935520172119
+          ],
+          [
+            "lab05_readme_c001",
+            0.40808072686195374
+          ],
+          [
+            "lab02_readme_c004",
+            0.4070214033126831
+          ],
+          [
+            "lab05_practice_student_task_c001",
+            0.4069446921348572
+          ]
+        ],
+        "num_nodes": 231
+      },
+      "diagnostics": [
+        "RETRIEVAL: 5 chunk(s) via hnsw in 6.9 ms; top-1 cosine 0.452; 5/5 above the 0.35 threshold.",
+        "DIAGNOSIS: grounding problem - the passages are close in embedding space but share none of the question's key terms (ingredients, classic, french, omelette); treated as a semantic false positive."
+      ],
+      "retrieved_sources": [
+        "lab08/README.md",
+        "lab06/practice/STUDENT_TASK.md",
+        "lab04/README.md",
+        "lab05/practice/STUDENT_TASK.md"
+      ],
+      "cited_sources": [],
+      "keywords_found": [],
+      "keywords_in_evidence": {},
+      "extractive_keyword_ranks": {},
+      "checks": {
+        "retrieval_and_gates": true,
+        "answer": true,
+        "expected_sources_retrieved": null,
+        "expected_sources_cited": null
+      },
+      "passed": true
+    },
+    {
+      "id": "q5_misleading",
+      "type": "misleading",
+      "question": "Why does PostgreSQL's crash recovery run an undo pass to roll back loser transactions?",
+      "answerable": false,
+      "expected_sources": [],
+      "expected_keywords": [],
+      "ground_truth": "False premise: Lab 8 states that PostgreSQL has no undo pass. MVCC leaves an aborted transaction's tuple versions in place (marked invisible by the commit log) and VACUUM removes them later; the undo pass belongs to ARIES. The pipeline must abstain instead of answering.",
+      "status": "abstained",
+      "abstained": true,
+      "abstention_reason": "generator_insufficient_evidence",
+      "answer": "INSUFFICIENT_EVIDENCE: the retrieved passages do not support an answer to this question (its premise may be false or unsupported by the course material).",
+      "citations": [],
+      "stripped_citations": [],
+      "generator": "groq",
+      "generator_note": "api",
+      "cache_hit": false,
+      "method": "hnsw",
+      "k": 5,
+      "gate": {
+        "passed": true,
+        "gate": null,
+        "reason": null,
+        "top_score": 0.7947,
+        "min_similarity": 0.35,
+        "min_keyword_overlap": 1,
+        "query_keywords": [
+          "postgresql",
+          "crash",
+          "recovery",
+          "run",
+          "undo",
+          "pass",
+          "roll",
+          "back",
+          "loser",
+          "transactions"
+        ],
+        "matched_keywords": [
+          "postgresql",
+          "crash",
+          "recovery",
+          "run",
+          "undo",
+          "pass",
+          "roll",
+          "back",
+          "loser",
+          "transactions"
+        ]
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "lab08_readme_c015",
+          "score": 0.7947,
+          "source_path": "lab08/README.md",
+          "section": "Lab 8 - Crash Recovery with ARIES > ARIES restart recovery > 3. Undo: remove the losers"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "lab08_readme_c029",
+          "score": 0.7936,
+          "source_path": "lab08/README.md",
+          "section": "Lab 8 - Crash Recovery with ARIES > Run the PostgreSQL examples > Optional instructor demo: a real crash"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "lab08_practice_student_task_c009",
+          "score": 0.7932,
+          "source_path": "lab08/practice/STUDENT_TASK.md",
+          "section": "Practice 8 — Build a recoverable page store > Required behavior > Crash and recovery"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "lab08_readme_c020",
+          "score": 0.7844,
+          "source_path": "lab08/README.md",
+          "section": "Lab 8 - Crash Recovery with ARIES > Audit logging integration"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "lab08_practice_student_task_c010",
+          "score": 0.7789,
+          "source_path": "lab08/practice/STUDENT_TASK.md",
+          "section": "Practice 8 — Build a recoverable page store > Required behavior > Crash and recovery"
+        }
+      ],
+      "retrieval_ms": 7.084,
+      "generation_ms": 445.0,
+      "search_trace": {
+        "entry_point_id": 27,
+        "entry_point_level": 1,
+        "k": 5,
+        "ef_search": 50,
+        "layer_transitions": [
+          {
+            "layer": 1,
+            "start_node": 27,
+            "num_hops": 1,
+            "path": [
+              27,
+              163
+            ],
+            "exit_node": 163,
+            "exit_score": 0.7748540639877319
+          }
+        ],
+        "layer0_visited_count": 133,
+        "similarity_computations": 138,
+        "exact_fallback_filled": 0,
+        "final_candidates": [
+          [
+            "lab08_readme_c015",
+            0.7946993112564087
+          ],
+          [
+            "lab08_readme_c029",
+            0.7935569882392883
+          ],
+          [
+            "lab08_practice_student_task_c009",
+            0.7932222485542297
+          ],
+          [
+            "lab08_readme_c020",
+            0.7843904495239258
+          ],
+          [
+            "lab08_practice_student_task_c010",
+            0.7789110541343689
+          ],
+          [
+            "lab08_readme_c016",
+            0.7748540639877319
+          ],
+          [
+            "lab08_practice_worksheet_c009",
+            0.7745710611343384
+          ],
+          [
+            "lab08_readme_c022",
+            0.7660165429115295
+          ],
+          [
+            "lab08_readme_c026",
+            0.7654694318771362
+          ],
+          [
+            "lab08_readme_c028",
+            0.7582927942276001
+          ],
+          [
+            "lab08_practice_student_task_c013",
+            0.7570012807846069
+          ],
+          [
+            "lab08_readme_c032",
+            0.7556989192962646
+          ],
+          [
+            "lab08_readme_c025",
+            0.7554125785827637
+          ],
+          [
+            "lab07_readme_c021",
+            0.7551076412200928
+          ],
+          [
+            "lab08_practice_worksheet_c010",
+            0.7537716031074524
+          ],
+          [
+            "lab08_readme_c001",
+            0.7525115013122559
+          ],
+          [
+            "lab07_readme_c010",
+            0.7499868869781494
+          ],
+          [
+            "lab08_disaster_recovery_plan_c005",
+            0.7466206550598145
+          ],
+          [
+            "lab08_readme_c030",
+            0.7437524795532227
+          ],
+          [
+            "lab07_readme_c008",
+            0.7437081933021545
+          ],
+          [
+            "lab08_readme_c004",
+            0.7419761419296265
+          ],
+          [
+            "lab08_practice_worksheet_c003",
+            0.739484429359436
+          ],
+          [
+            "lab08_readme_c009",
+            0.7376646995544434
+          ],
+          [
+            "lab08_readme_c023",
+            0.7327111959457397
+          ],
+          [
+            "lab08_readme_c021",
+            0.731744110584259
+          ],
+          [
+            "lab08_readme_c005",
+            0.7307816743850708
+          ],
+          [
+            "lab08_disaster_recovery_plan_c014",
+            0.7283042669296265
+          ],
+          [
+            "lab07_readme_c009",
+            0.7271277904510498
+          ],
+          [
+            "lab08_readme_c012",
+            0.7255463004112244
+          ],
+          [
+            "lab08_disaster_recovery_plan_c013",
+            0.7249983549118042
+          ],
+          [
+            "lab08_readme_c017",
+            0.724581778049469
+          ],
+          [
+            "lab08_readme_c027",
+            0.7242517471313477
+          ],
+          [
+            "lab08_readme_c000",
+            0.7238079309463501
+          ],
+          [
+            "lab08_practice_student_task_c007",
+            0.7219820618629456
+          ],
+          [
+            "lab08_practice_student_task_c005",
+            0.721709132194519
+          ],
+          [
+            "lab08_readme_c018",
+            0.721632719039917
+          ],
+          [
+            "lab08_disaster_recovery_plan_c011",
+            0.7214195728302002
+          ],
+          [
+            "lab08_readme_c013",
+            0.7187500596046448
+          ],
+          [
+            "lab07_readme_c018",
+            0.7178454399108887
+          ],
+          [
+            "lab08_practice_student_task_c001",
+            0.7145931720733643
+          ],
+          [
+            "lab08_practice_student_task_c014",
+            0.7136199474334717
+          ],
+          [
+            "lab08_disaster_recovery_plan_c007",
+            0.7128931283950806
+          ],
+          [
+            "lab08_practice_student_task_c008",
+            0.7099941968917847
+          ],
+          [
+            "lab08_practice_worksheet_c004",
+            0.7088485956192017
+          ],
+          [
+            "lab08_practice_student_task_c011",
+            0.7082748413085938
+          ],
+          [
+            "lab08_readme_c003",
+            0.7081338167190552
+          ],
+          [
+            "lab08_practice_worksheet_c005",
+            0.7060157060623169
+          ],
+          [
+            "lab07_practice_student_task_c006",
+            0.705152690410614
+          ],
+          [
+            "lab07_readme_c019",
+            0.7047012448310852
+          ],
+          [
+            "lab08_readme_c014",
+            0.7011922597885132
+          ]
+        ],
+        "num_nodes": 231
+      },
+      "diagnostics": [
+        "RETRIEVAL: 5 chunk(s) via hnsw in 7.1 ms; top-1 cosine 0.795; 5/5 above the 0.35 threshold.",
+        "RETRIEVAL: evidence was accepted by both gates. GENERATION: the groq generator reported INSUFFICIENT_EVIDENCE, i.e. it judged the answer unsupported or the premise false."
+      ],
+      "retrieved_sources": [
+        "lab08/README.md",
+        "lab08/practice/STUDENT_TASK.md"
+      ],
+      "cited_sources": [],
+      "keywords_found": [],
+      "keywords_in_evidence": {},
+      "extractive_keyword_ranks": {},
+      "checks": {
+        "retrieval_and_gates": null,
+        "answer": true,
+        "expected_sources_retrieved": null,
+        "expected_sources_cited": null
+      },
+      "passed": true
+    }
+  ],
+  "search_methods": {
+    "num_queries": 167,
+    "num_questions": 5,
+    "num_headings": 162,
+    "num_nodes": 231,
+    "k": 5,
+    "mean_embed_ms": 5.01811687421879,
+    "exact_mean_query_ms": 0.023924958103400527,
+    "timing_repeats": 5,
+    "methods": [
+      {
+        "method": "hnsw",
+        "ef": 10,
+        "mean_recall": 0.9964071856287425,
+        "perfect_queries": 166,
+        "top1_agreement": 1.0,
+        "mean_visited_nodes": 80.66467065868264,
+        "mean_query_ms": 0.17168778445310948
+      },
+      {
+        "method": "hnsw",
+        "ef": 50,
+        "mean_recall": 1.0,
+        "perfect_queries": 167,
+        "top1_agreement": 1.0,
+        "mean_visited_nodes": 181.7245508982036,
+        "mean_query_ms": 0.3225949042094007
+      }
+    ]
+  },
+  "ablation_k": {
+    "question_id": "q1_factual",
+    "method": "hnsw",
+    "chunk_size": 150,
+    "overlap": 30,
+    "k_values": [
+      2,
+      5
+    ],
+    "runs": [
+      {
+        "id": "q1_factual",
+        "type": "factual",
+        "question": "How many pages does the AVG(gpa) query read in the row store compared to the column store?",
+        "answerable": true,
+        "expected_sources": [
+          "lab02/README.md"
+        ],
+        "expected_keywords": [
+          "1370",
+          "196"
+        ],
+        "ground_truth": "AVG(gpa) reads 1370 pages with row storage (NSM) and 196 pages with column storage (DSM), about 7x fewer, because the gpa column alone is 4 bytes (1023 values per page).",
+        "status": "supported",
+        "abstained": false,
+        "abstention_reason": null,
+        "answer": "The `AVG(gpa)` query reads 1370 pages in the row store and 196 pages in the column store [lab02_readme_c006].",
+        "citations": [
+          "lab02_readme_c006"
+        ],
+        "stripped_citations": [],
+        "generator": "groq",
+        "generator_note": "api",
+        "cache_hit": false,
+        "method": "hnsw",
+        "k": 2,
+        "gate": {
+          "passed": true,
+          "gate": null,
+          "reason": null,
+          "top_score": 0.8521,
+          "min_similarity": 0.35,
+          "min_keyword_overlap": 1,
+          "query_keywords": [
+            "how",
+            "many",
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ],
+          "matched_keywords": [
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ]
+        },
+        "retrieved": [
+          {
+            "rank": 1,
+            "chunk_id": "lab02_readme_c006",
+            "score": 0.8521,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)",
+            "expected_keywords_in_chunk": [
+              "1370",
+              "196"
+            ]
+          },
+          {
+            "rank": 2,
+            "chunk_id": "lab02_practice_student_task_c004",
+            "score": 0.8041,
+            "source_path": "lab02/practice/STUDENT_TASK.md",
+            "section": "Lab 2 Practice > Task 3 — Calculate Average GPA",
+            "expected_keywords_in_chunk": []
+          }
+        ],
+        "retrieval_ms": 19.481,
+        "generation_ms": 508.468,
+        "search_trace": {
+          "entry_point_id": 27,
+          "entry_point_level": 1,
+          "k": 2,
+          "ef_search": 50,
+          "layer_transitions": [
+            {
+              "layer": 1,
+              "start_node": 27,
+              "num_hops": 1,
+              "path": [
+                27,
+                68
+              ],
+              "exit_node": 68,
+              "exit_score": 0.7007777690887451
+            }
+          ],
+          "layer0_visited_count": 203,
+          "similarity_computations": 205,
+          "exact_fallback_filled": 0,
+          "final_candidates": [
+            [
+              "lab02_readme_c006",
+              0.8521028757095337
+            ],
+            [
+              "lab02_practice_student_task_c004",
+              0.8040616512298584
+            ],
+            [
+              "lab02_readme_c009",
+              0.757904589176178
+            ],
+            [
+              "lab02_practice_readme_c000",
+              0.7375704050064087
+            ],
+            [
+              "lab06_readme_c020",
+              0.7341034412384033
+            ],
+            [
+              "lab06_readme_c019",
+              0.7313997745513916
+            ],
+            [
+              "lab06_practice_student_task_c007",
+              0.7309368848800659
+            ],
+            [
+              "lab05_practice_student_task_c008",
+              0.7281585335731506
+            ],
+            [
+              "lab02_readme_c003",
+              0.7208585143089294
+            ],
+            [
+              "lab02_readme_c001",
+              0.719523549079895
+            ],
+            [
+              "lab02_readme_c000",
+              0.7183825969696045
+            ],
+            [
+              "lab06_readme_c012",
+              0.7102554440498352
+            ],
+            [
+              "lab06_readme_c013",
+              0.7094626426696777
+            ],
+            [
+              "lab02_readme_c004",
+              0.7092266082763672
+            ],
+            [
+              "lab06_readme_c008",
+              0.7087678909301758
+            ],
+            [
+              "lab06_practice_student_task_c008",
+              0.7076938152313232
+            ],
+            [
+              "lab06_readme_c006",
+              0.7050315141677856
+            ],
+            [
+              "lab05_practice_readme_c000",
+              0.7007777690887451
+            ],
+            [
+              "lab06_readme_c010",
+              0.6985357999801636
+            ],
+            [
+              "lab04_readme_c018",
+              0.6962772607803345
+            ],
+            [
+              "lab06_readme_c003",
+              0.6953765153884888
+            ],
+            [
+              "lab06_practice_student_task_c001",
+              0.6947556734085083
+            ],
+            [
+              "lab06_readme_c001",
+              0.6931136846542358
+            ],
+            [
+              "lab06_readme_c014",
+              0.6915234923362732
+            ],
+            [
+              "lab05_readme_c005",
+              0.6902267932891846
+            ],
+            [
+              "lab06_readme_c004",
+              0.6869477033615112
+            ],
+            [
+              "lab06_readme_c009",
+              0.6862181425094604
+            ],
+            [
+              "lab06_readme_c015",
+              0.6837168335914612
+            ],
+            [
+              "lab05_practice_student_task_c002",
+              0.6785565614700317
+            ],
+            [
+              "lab05_readme_c010",
+              0.6765854358673096
+            ],
+            [
+              "lab05_readme_c006",
+              0.6739049553871155
+            ],
+            [
+              "lab02_practice_student_task_c005",
+              0.6711674928665161
+            ],
+            [
+              "lab02_readme_c007",
+              0.6702382564544678
+            ],
+            [
+              "lab05_readme_c009",
+              0.669617235660553
+            ],
+            [
+              "lab07_readme_c021",
+              0.6694595217704773
+            ],
+            [
+              "lab04_readme_c014",
+              0.6656416058540344
+            ],
+            [
+              "lab05_readme_c000",
+              0.6647384762763977
+            ],
+            [
+              "lab08_practice_student_task_c000",
+              0.6639888286590576
+            ],
+            [
+              "lab06_readme_c018",
+              0.6623212099075317
+            ],
+            [
+              "lab04_readme_c007",
+              0.6622018814086914
+            ],
+            [
+              "lab05_readme_c011",
+              0.661463737487793
+            ],
+            [
+              "lab08_practice_student_task_c015",
+              0.6611040234565735
+            ],
+            [
+              "lab06_readme_c005",
+              0.6601958870887756
+            ],
+            [
+              "lab02_readme_c008",
+              0.6594051122665405
+            ],
+            [
+              "lab08_practice_worksheet_c002",
+              0.6588886976242065
+            ],
+            [
+              "lab08_practice_student_task_c003",
+              0.6588073372840881
+            ],
+            [
+              "lab06_readme_c000",
+              0.6576770544052124
+            ],
+            [
+              "lab08_practice_worksheet_c007",
+              0.6556174755096436
+            ],
+            [
+              "lab02_readme_c005",
+              0.6545653343200684
+            ],
+            [
+              "lab04_readme_c000",
+              0.6542046070098877
+            ]
+          ],
+          "num_nodes": 231
+        },
+        "diagnostics": [
+          "RETRIEVAL: 2 chunk(s) via hnsw in 19.5 ms; top-1 cosine 0.852; 2/2 above the 0.35 threshold.",
+          "GENERATION: groq produced the answer; 1 citation(s) resolved to retrieved chunks."
+        ],
+        "retrieved_sources": [
+          "lab02/README.md",
+          "lab02/practice/STUDENT_TASK.md"
+        ],
+        "cited_sources": [
+          "lab02/README.md"
+        ],
+        "keywords_found": [
+          "1370",
+          "196"
+        ],
+        "keywords_in_evidence": {
+          "1370": [
+            "lab02_readme_c006"
+          ],
+          "196": [
+            "lab02_readme_c006"
+          ]
+        },
+        "extractive_keyword_ranks": {},
+        "checks": {
+          "retrieval_and_gates": true,
+          "answer": true,
+          "expected_sources_retrieved": true,
+          "expected_sources_cited": true
+        },
+        "passed": true
+      },
+      {
+        "id": "q1_factual",
+        "type": "factual",
+        "question": "How many pages does the AVG(gpa) query read in the row store compared to the column store?",
+        "answerable": true,
+        "expected_sources": [
+          "lab02/README.md"
+        ],
+        "expected_keywords": [
+          "1370",
+          "196"
+        ],
+        "ground_truth": "AVG(gpa) reads 1370 pages with row storage (NSM) and 196 pages with column storage (DSM), about 7x fewer, because the gpa column alone is 4 bytes (1023 values per page).",
+        "status": "supported",
+        "abstained": false,
+        "abstention_reason": null,
+        "answer": "The AVG(gpa) query reads 1370 pages in the row store and 196 pages in the column store [lab02_readme_c006].",
+        "citations": [
+          "lab02_readme_c006"
+        ],
+        "stripped_citations": [],
+        "generator": "groq",
+        "generator_note": "cache hit",
+        "cache_hit": true,
+        "method": "hnsw",
+        "k": 5,
+        "gate": {
+          "passed": true,
+          "gate": null,
+          "reason": null,
+          "top_score": 0.8521,
+          "min_similarity": 0.35,
+          "min_keyword_overlap": 1,
+          "query_keywords": [
+            "how",
+            "many",
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ],
+          "matched_keywords": [
+            "many",
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ]
+        },
+        "retrieved": [
+          {
+            "rank": 1,
+            "chunk_id": "lab02_readme_c006",
+            "score": 0.8521,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)",
+            "expected_keywords_in_chunk": [
+              "1370",
+              "196"
+            ]
+          },
+          {
+            "rank": 2,
+            "chunk_id": "lab02_practice_student_task_c004",
+            "score": 0.8041,
+            "source_path": "lab02/practice/STUDENT_TASK.md",
+            "section": "Lab 2 Practice > Task 3 — Calculate Average GPA",
+            "expected_keywords_in_chunk": []
+          },
+          {
+            "rank": 3,
+            "chunk_id": "lab02_readme_c009",
+            "score": 0.7579,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Practice",
+            "expected_keywords_in_chunk": []
+          },
+          {
+            "rank": 4,
+            "chunk_id": "lab02_practice_readme_c000",
+            "score": 0.7376,
+            "source_path": "lab02/practice/README.md",
+            "section": "Lab 2 Practice",
+            "expected_keywords_in_chunk": []
+          },
+          {
+            "rank": 5,
+            "chunk_id": "lab06_readme_c020",
+            "score": 0.7341,
+            "source_path": "lab06/README.md",
+            "section": "Lab 6 — Query Optimization & Cost-Based Planning > Simplifications and limits",
+            "expected_keywords_in_chunk": []
+          }
+        ],
+        "retrieval_ms": 8.014,
+        "generation_ms": 0.676,
+        "search_trace": {
+          "entry_point_id": 27,
+          "entry_point_level": 1,
+          "k": 5,
+          "ef_search": 50,
+          "layer_transitions": [
+            {
+              "layer": 1,
+              "start_node": 27,
+              "num_hops": 1,
+              "path": [
+                27,
+                68
+              ],
+              "exit_node": 68,
+              "exit_score": 0.7007777690887451
+            }
+          ],
+          "layer0_visited_count": 203,
+          "similarity_computations": 205,
+          "exact_fallback_filled": 0,
+          "final_candidates": [
+            [
+              "lab02_readme_c006",
+              0.8521028757095337
+            ],
+            [
+              "lab02_practice_student_task_c004",
+              0.8040616512298584
+            ],
+            [
+              "lab02_readme_c009",
+              0.757904589176178
+            ],
+            [
+              "lab02_practice_readme_c000",
+              0.7375704050064087
+            ],
+            [
+              "lab06_readme_c020",
+              0.7341034412384033
+            ],
+            [
+              "lab06_readme_c019",
+              0.7313997745513916
+            ],
+            [
+              "lab06_practice_student_task_c007",
+              0.7309368848800659
+            ],
+            [
+              "lab05_practice_student_task_c008",
+              0.7281585335731506
+            ],
+            [
+              "lab02_readme_c003",
+              0.7208585143089294
+            ],
+            [
+              "lab02_readme_c001",
+              0.719523549079895
+            ],
+            [
+              "lab02_readme_c000",
+              0.7183825969696045
+            ],
+            [
+              "lab06_readme_c012",
+              0.7102554440498352
+            ],
+            [
+              "lab06_readme_c013",
+              0.7094626426696777
+            ],
+            [
+              "lab02_readme_c004",
+              0.7092266082763672
+            ],
+            [
+              "lab06_readme_c008",
+              0.7087678909301758
+            ],
+            [
+              "lab06_practice_student_task_c008",
+              0.7076938152313232
+            ],
+            [
+              "lab06_readme_c006",
+              0.7050315141677856
+            ],
+            [
+              "lab05_practice_readme_c000",
+              0.7007777690887451
+            ],
+            [
+              "lab06_readme_c010",
+              0.6985357999801636
+            ],
+            [
+              "lab04_readme_c018",
+              0.6962772607803345
+            ],
+            [
+              "lab06_readme_c003",
+              0.6953765153884888
+            ],
+            [
+              "lab06_practice_student_task_c001",
+              0.6947556734085083
+            ],
+            [
+              "lab06_readme_c001",
+              0.6931136846542358
+            ],
+            [
+              "lab06_readme_c014",
+              0.6915234923362732
+            ],
+            [
+              "lab05_readme_c005",
+              0.6902267932891846
+            ],
+            [
+              "lab06_readme_c004",
+              0.6869477033615112
+            ],
+            [
+              "lab06_readme_c009",
+              0.6862181425094604
+            ],
+            [
+              "lab06_readme_c015",
+              0.6837168335914612
+            ],
+            [
+              "lab05_practice_student_task_c002",
+              0.6785565614700317
+            ],
+            [
+              "lab05_readme_c010",
+              0.6765854358673096
+            ],
+            [
+              "lab05_readme_c006",
+              0.6739049553871155
+            ],
+            [
+              "lab02_practice_student_task_c005",
+              0.6711674928665161
+            ],
+            [
+              "lab02_readme_c007",
+              0.6702382564544678
+            ],
+            [
+              "lab05_readme_c009",
+              0.669617235660553
+            ],
+            [
+              "lab07_readme_c021",
+              0.6694595217704773
+            ],
+            [
+              "lab04_readme_c014",
+              0.6656416058540344
+            ],
+            [
+              "lab05_readme_c000",
+              0.6647384762763977
+            ],
+            [
+              "lab08_practice_student_task_c000",
+              0.6639888286590576
+            ],
+            [
+              "lab06_readme_c018",
+              0.6623212099075317
+            ],
+            [
+              "lab04_readme_c007",
+              0.6622018814086914
+            ],
+            [
+              "lab05_readme_c011",
+              0.661463737487793
+            ],
+            [
+              "lab08_practice_student_task_c015",
+              0.6611040234565735
+            ],
+            [
+              "lab06_readme_c005",
+              0.6601958870887756
+            ],
+            [
+              "lab02_readme_c008",
+              0.6594051122665405
+            ],
+            [
+              "lab08_practice_worksheet_c002",
+              0.6588886976242065
+            ],
+            [
+              "lab08_practice_student_task_c003",
+              0.6588073372840881
+            ],
+            [
+              "lab06_readme_c000",
+              0.6576770544052124
+            ],
+            [
+              "lab08_practice_worksheet_c007",
+              0.6556174755096436
+            ],
+            [
+              "lab02_readme_c005",
+              0.6545653343200684
+            ],
+            [
+              "lab04_readme_c000",
+              0.6542046070098877
+            ]
+          ],
+          "num_nodes": 231
+        },
+        "diagnostics": [
+          "RETRIEVAL: 5 chunk(s) via hnsw in 8.0 ms; top-1 cosine 0.852; 5/5 above the 0.35 threshold.",
+          "GENERATION: groq produced the answer (served from the response cache); 1 citation(s) resolved to retrieved chunks."
+        ],
+        "retrieved_sources": [
+          "lab02/README.md",
+          "lab02/practice/STUDENT_TASK.md",
+          "lab02/practice/README.md",
+          "lab06/README.md"
+        ],
+        "cited_sources": [
+          "lab02/README.md"
+        ],
+        "keywords_found": [
+          "1370",
+          "196"
+        ],
+        "keywords_in_evidence": {
+          "1370": [
+            "lab02_readme_c006"
+          ],
+          "196": [
+            "lab02_readme_c006"
+          ]
+        },
+        "extractive_keyword_ranks": {},
+        "checks": {
+          "retrieval_and_gates": true,
+          "answer": true,
+          "expected_sources_retrieved": true,
+          "expected_sources_cited": true
+        },
+        "passed": true
+      }
+    ]
+  },
+  "ablation_chunking": {
+    "question_id": "q1_factual",
+    "method": "hnsw",
+    "k": 5,
+    "chunk_configs": [
+      [
+        100,
+        20
+      ],
+      [
+        200,
+        40
+      ]
+    ],
+    "runs": [
+      {
+        "id": "q1_factual",
+        "type": "factual",
+        "question": "How many pages does the AVG(gpa) query read in the row store compared to the column store?",
+        "answerable": true,
+        "expected_sources": [
+          "lab02/README.md"
+        ],
+        "expected_keywords": [
+          "1370",
+          "196"
+        ],
+        "ground_truth": "AVG(gpa) reads 1370 pages with row storage (NSM) and 196 pages with column storage (DSM), about 7x fewer, because the gpa column alone is 4 bytes (1023 values per page).",
+        "status": "supported",
+        "abstained": false,
+        "abstention_reason": null,
+        "answer": "The `AVG(gpa)` query reads 1370 pages in the row store and 196 pages in the column store [lab02_readme_c006].",
+        "citations": [
+          "lab02_readme_c006"
+        ],
+        "stripped_citations": [],
+        "generator": "groq",
+        "generator_note": "api",
+        "cache_hit": false,
+        "method": "hnsw",
+        "k": 5,
+        "gate": {
+          "passed": true,
+          "gate": null,
+          "reason": null,
+          "top_score": 0.8637,
+          "min_similarity": 0.35,
+          "min_keyword_overlap": 1,
+          "query_keywords": [
+            "how",
+            "many",
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ],
+          "matched_keywords": [
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ]
+        },
+        "retrieved": [
+          {
+            "rank": 1,
+            "chunk_id": "lab02_readme_c006",
+            "score": 0.8637,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "lab02_practice_student_task_c005",
+            "score": 0.8041,
+            "source_path": "lab02/practice/STUDENT_TASK.md",
+            "section": "Lab 2 Practice > Task 3 — Calculate Average GPA"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "lab02_readme_c007",
+            "score": 0.7756,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "lab02_readme_c010",
+            "score": 0.7579,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Practice"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "lab02_practice_readme_c000",
+            "score": 0.7376,
+            "source_path": "lab02/practice/README.md",
+            "section": "Lab 2 Practice"
+          }
+        ],
+        "retrieval_ms": 8.163,
+        "generation_ms": 496.925,
+        "search_trace": {
+          "entry_point_id": 27,
+          "entry_point_level": 1,
+          "k": 5,
+          "ef_search": 50,
+          "layer_transitions": [
+            {
+              "layer": 1,
+              "start_node": 27,
+              "num_hops": 1,
+              "path": [
+                27,
+                135
+              ],
+              "exit_node": 135,
+              "exit_score": 0.6930302381515503
+            }
+          ],
+          "layer0_visited_count": 187,
+          "similarity_computations": 195,
+          "exact_fallback_filled": 0,
+          "final_candidates": [
+            [
+              "lab02_readme_c006",
+              0.8637120723724365
+            ],
+            [
+              "lab02_practice_student_task_c005",
+              0.8040616512298584
+            ],
+            [
+              "lab02_readme_c007",
+              0.7756474018096924
+            ],
+            [
+              "lab02_readme_c010",
+              0.757904589176178
+            ],
+            [
+              "lab02_practice_readme_c000",
+              0.7375704050064087
+            ],
+            [
+              "lab06_practice_student_task_c012",
+              0.7328389883041382
+            ],
+            [
+              "lab06_readme_c021",
+              0.7270882725715637
+            ],
+            [
+              "lab06_readme_c028",
+              0.7243902683258057
+            ],
+            [
+              "lab02_readme_c003",
+              0.7208585143089294
+            ],
+            [
+              "lab06_practice_student_task_c011",
+              0.7205796241760254
+            ],
+            [
+              "lab02_readme_c001",
+              0.7202956676483154
+            ],
+            [
+              "lab02_readme_c000",
+              0.7186249494552612
+            ],
+            [
+              "lab02_readme_c004",
+              0.7167737483978271
+            ],
+            [
+              "lab06_readme_c009",
+              0.7157551050186157
+            ],
+            [
+              "lab06_readme_c027",
+              0.7140872478485107
+            ],
+            [
+              "lab05_practice_student_task_c009",
+              0.7132615447044373
+            ],
+            [
+              "lab06_readme_c012",
+              0.7053425312042236
+            ],
+            [
+              "lab06_readme_c029",
+              0.7049336433410645
+            ],
+            [
+              "lab06_readme_c004",
+              0.7042356133460999
+            ],
+            [
+              "lab06_readme_c018",
+              0.7036145925521851
+            ],
+            [
+              "lab05_practice_readme_c000",
+              0.7007777690887451
+            ],
+            [
+              "lab05_readme_c008",
+              0.7002530694007874
+            ],
+            [
+              "lab04_readme_c024",
+              0.7000610828399658
+            ],
+            [
+              "lab06_readme_c007",
+              0.6998292207717896
+            ],
+            [
+              "lab06_readme_c001",
+              0.6984608769416809
+            ],
+            [
+              "lab06_practice_student_task_c003",
+              0.6932927370071411
+            ],
+            [
+              "lab06_practice_student_task_c002",
+              0.6930302381515503
+            ],
+            [
+              "lab06_readme_c016",
+              0.6928920745849609
+            ],
+            [
+              "lab06_readme_c013",
+              0.6927785873413086
+            ],
+            [
+              "lab06_readme_c020",
+              0.6925981044769287
+            ],
+            [
+              "lab06_readme_c022",
+              0.6914785504341125
+            ],
+            [
+              "lab06_readme_c015",
+              0.6892493367195129
+            ],
+            [
+              "lab05_readme_c007",
+              0.686669111251831
+            ],
+            [
+              "lab06_readme_c023",
+              0.6837168335914612
+            ],
+            [
+              "lab02_readme_c005",
+              0.680893063545227
+            ],
+            [
+              "lab02_readme_c008",
+              0.6798325777053833
+            ],
+            [
+              "lab05_practice_student_task_c002",
+              0.6790159940719604
+            ],
+            [
+              "lab05_practice_student_task_c010",
+              0.6779842376708984
+            ],
+            [
+              "lab05_readme_c014",
+              0.6765854358673096
+            ],
+            [
+              "lab06_readme_c005",
+              0.6752657890319824
+            ],
+            [
+              "lab05_practice_student_task_c003",
+              0.674410879611969
+            ],
+            [
+              "lab06_readme_c011",
+              0.674062192440033
+            ],
+            [
+              "lab04_readme_c025",
+              0.6722062826156616
+            ],
+            [
+              "lab02_practice_student_task_c006",
+              0.6711674928665161
+            ],
+            [
+              "lab06_practice_student_task_c000",
+              0.6696356534957886
+            ],
+            [
+              "lab06_readme_c019",
+              0.6690888404846191
+            ],
+            [
+              "lab06_readme_c014",
+              0.6670528054237366
+            ],
+            [
+              "lab06_practice_student_task_c013",
+              0.666764497756958
+            ],
+            [
+              "lab06_readme_c006",
+              0.6665934324264526
+            ],
+            [
+              "lab06_readme_c030",
+              0.6656992435455322
+            ]
+          ],
+          "num_nodes": 310
+        },
+        "diagnostics": [
+          "RETRIEVAL: 5 chunk(s) via hnsw in 8.2 ms; top-1 cosine 0.864; 5/5 above the 0.35 threshold.",
+          "GENERATION: groq produced the answer; 1 citation(s) resolved to retrieved chunks."
+        ],
+        "retrieved_sources": [
+          "lab02/README.md",
+          "lab02/practice/STUDENT_TASK.md",
+          "lab02/practice/README.md"
+        ],
+        "cited_sources": [
+          "lab02/README.md"
+        ],
+        "keywords_found": [
+          "1370",
+          "196"
+        ],
+        "keywords_in_evidence": {
+          "1370": [
+            "lab02_readme_c006"
+          ],
+          "196": [
+            "lab02_readme_c006"
+          ]
+        },
+        "extractive_keyword_ranks": {},
+        "checks": {
+          "retrieval_and_gates": true,
+          "answer": true,
+          "expected_sources_retrieved": true,
+          "expected_sources_cited": true
+        },
+        "passed": true,
+        "chunk_size": 100,
+        "overlap": 20,
+        "num_chunks": 310,
+        "mean_chunk_words": 79.00645161290322,
+        "max_chunk_words": 100
+      },
+      {
+        "id": "q1_factual",
+        "type": "factual",
+        "question": "How many pages does the AVG(gpa) query read in the row store compared to the column store?",
+        "answerable": true,
+        "expected_sources": [
+          "lab02/README.md"
+        ],
+        "expected_keywords": [
+          "1370",
+          "196"
+        ],
+        "ground_truth": "AVG(gpa) reads 1370 pages with row storage (NSM) and 196 pages with column storage (DSM), about 7x fewer, because the gpa column alone is 4 bytes (1023 values per page).",
+        "status": "supported",
+        "abstained": false,
+        "abstention_reason": null,
+        "answer": "The AVG(gpa) query reads 1370 pages in the row store and 196 pages in the column store [lab02_readme_c004].",
+        "citations": [
+          "lab02_readme_c004"
+        ],
+        "stripped_citations": [],
+        "generator": "groq",
+        "generator_note": "api",
+        "cache_hit": false,
+        "method": "hnsw",
+        "k": 5,
+        "gate": {
+          "passed": true,
+          "gate": null,
+          "reason": null,
+          "top_score": 0.8521,
+          "min_similarity": 0.35,
+          "min_keyword_overlap": 1,
+          "query_keywords": [
+            "how",
+            "many",
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ],
+          "matched_keywords": [
+            "pages",
+            "avg",
+            "gpa",
+            "query",
+            "read",
+            "row",
+            "store",
+            "column"
+          ]
+        },
+        "retrieved": [
+          {
+            "rank": 1,
+            "chunk_id": "lab02_readme_c004",
+            "score": 0.8521,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Results > 2. Row vs column storage (`bench_storage.py`)"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "lab02_practice_student_task_c003",
+            "score": 0.8041,
+            "source_path": "lab02/practice/STUDENT_TASK.md",
+            "section": "Lab 2 Practice > Task 3 — Calculate Average GPA"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "lab02_readme_c006",
+            "score": 0.7579,
+            "source_path": "lab02/README.md",
+            "section": "Lab 2 — Buffer Pool, Row vs Column Storage, Page Encryption > Practice"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "lab06_readme_c013",
+            "score": 0.7388,
+            "source_path": "lab06/README.md",
+            "section": "Lab 6 — Query Optimization & Cost-Based Planning > PostgreSQL experiment"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "lab02_practice_readme_c000",
+            "score": 0.7376,
+            "source_path": "lab02/practice/README.md",
+            "section": "Lab 2 Practice"
+          }
+        ],
+        "retrieval_ms": 11.585,
+        "generation_ms": 685.473,
+        "search_trace": {
+          "entry_point_id": 27,
+          "entry_point_level": 1,
+          "k": 5,
+          "ef_search": 50,
+          "layer_transitions": [
+            {
+              "layer": 1,
+              "start_node": 27,
+              "num_hops": 1,
+              "path": [
+                27,
+                84
+              ],
+              "exit_node": 84,
+              "exit_score": 0.7313997745513916
+            }
+          ],
+          "layer0_visited_count": 181,
+          "similarity_computations": 182,
+          "exact_fallback_filled": 0,
+          "final_candidates": [
+            [
+              "lab02_readme_c004",
+              0.8521028757095337
+            ],
+            [
+              "lab02_practice_student_task_c003",
+              0.8040616512298584
+            ],
+            [
+              "lab02_readme_c006",
+              0.757904589176178
+            ],
+            [
+              "lab06_readme_c013",
+              0.7388437390327454
+            ],
+            [
+              "lab02_practice_readme_c000",
+              0.7375704050064087
+            ],
+            [
+              "lab06_readme_c019",
+              0.7341034412384033
+            ],
+            [
+              "lab06_practice_student_task_c006",
+              0.7326182126998901
+            ],
+            [
+              "lab06_readme_c018",
+              0.7313997745513916
+            ],
+            [
+              "lab05_practice_student_task_c007",
+              0.7281585335731506
+            ],
+            [
+              "lab02_readme_c002",
+              0.7208585143089294
+            ],
+            [
+              "lab06_readme_c008",
+              0.7171729803085327
+            ],
+            [
+              "lab02_readme_c000",
+              0.7126986384391785
+            ],
+            [
+              "lab04_readme_c014",
+              0.71125328540802
+            ],
+            [
+              "lab06_readme_c006",
+              0.7049396634101868
+            ],
+            [
+              "lab02_readme_c003",
+              0.7027232646942139
+            ],
+            [
+              "lab06_readme_c004",
+              0.7026167511940002
+            ],
+            [
+              "lab05_practice_readme_c000",
+              0.7007777690887451
+            ],
+            [
+              "lab06_readme_c009",
+              0.6990654468536377
+            ],
+            [
+              "lab06_readme_c003",
+              0.6953765153884888
+            ],
+            [
+              "lab06_practice_student_task_c001",
+              0.6947556734085083
+            ],
+            [
+              "lab06_readme_c001",
+              0.6931136846542358
+            ],
+            [
+              "lab06_readme_c010",
+              0.6928920745849609
+            ],
+            [
+              "lab05_readme_c004",
+              0.6903917193412781
+            ],
+            [
+              "lab06_readme_c012",
+              0.688329815864563
+            ],
+            [
+              "lab06_readme_c014",
+              0.6837168335914612
+            ],
+            [
+              "lab05_readme_c008",
+              0.6765854358673096
+            ],
+            [
+              "lab06_readme_c007",
+              0.674062192440033
+            ],
+            [
+              "lab02_readme_c005",
+              0.6715232133865356
+            ],
+            [
+              "lab02_practice_student_task_c004",
+              0.6711674928665161
+            ],
+            [
+              "lab05_readme_c007",
+              0.669617235660553
+            ],
+            [
+              "lab07_readme_c019",
+              0.6694595217704773
+            ],
+            [
+              "lab06_practice_student_task_c007",
+              0.666764497756958
+            ],
+            [
+              "lab05_readme_c000",
+              0.6647384762763977
+            ],
+            [
+              "lab08_practice_student_task_c000",
+              0.6639888286590576
+            ],
+            [
+              "lab06_readme_c017",
+              0.6623212099075317
+            ],
+            [
+              "lab05_practice_student_task_c002",
+              0.6620781421661377
+            ],
+            [
+              "lab08_practice_worksheet_c001",
+              0.6620302796363831
+            ],
+            [
+              "lab08_practice_student_task_c013",
+              0.6620136499404907
+            ],
+            [
+              "lab05_readme_c009",
+              0.661463737487793
+            ],
+            [
+              "lab05_readme_c002",
+              0.6603596210479736
+            ],
+            [
+              "lab08_practice_student_task_c002",
+              0.6588073372840881
+            ],
+            [
+              "lab06_readme_c000",
+              0.6576770544052124
+            ],
+            [
+              "lab08_practice_worksheet_c004",
+              0.6556174755096436
+            ],
+            [
+              "lab04_readme_c000",
+              0.6542046070098877
+            ],
+            [
+              "lab06_readme_c002",
+              0.6523375511169434
+            ],
+            [
+              "lab07_readme_c001",
+              0.6516339778900146
+            ],
+            [
+              "lab04_readme_c011",
+              0.6509449481964111
+            ],
+            [
+              "lab06_readme_c005",
+              0.6497697830200195
+            ],
+            [
+              "lab06_practice_student_task_c000",
+              0.6497330665588379
+            ],
+            [
+              "lab07_readme_c015",
+              0.6496422290802002
+            ]
+          ],
+          "num_nodes": 196
+        },
+        "diagnostics": [
+          "RETRIEVAL: 5 chunk(s) via hnsw in 11.6 ms; top-1 cosine 0.852; 5/5 above the 0.35 threshold.",
+          "GENERATION: groq produced the answer; 1 citation(s) resolved to retrieved chunks."
+        ],
+        "retrieved_sources": [
+          "lab02/README.md",
+          "lab02/practice/STUDENT_TASK.md",
+          "lab06/README.md",
+          "lab02/practice/README.md"
+        ],
+        "cited_sources": [
+          "lab02/README.md"
+        ],
+        "keywords_found": [
+          "1370",
+          "196"
+        ],
+        "keywords_in_evidence": {
+          "1370": [
+            "lab02_readme_c004"
+          ],
+          "196": [
+            "lab02_readme_c004"
+          ]
+        },
+        "extractive_keyword_ranks": {},
+        "checks": {
+          "retrieval_and_gates": true,
+          "answer": true,
+          "expected_sources_retrieved": true,
+          "expected_sources_cited": true
+        },
+        "passed": true,
+        "chunk_size": 200,
+        "overlap": 40,
+        "num_chunks": 196,
+        "mean_chunk_words": 116.59183673469387,
+        "max_chunk_words": 200
+      }
+    ]
+  }
+}
